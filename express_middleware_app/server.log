@@ -1,0 +1,9 @@
+GET / 404 4 ms
+GET /api/v1/patients 200 1 ms
+GET / 404 1 ms
+GET /api/v1/patients/1 404 2 ms
+POST /api/v1/patients 400 1 ms
+POST /api/v1/patients 201 0 ms
+GET /api/v1/patients 200 0 ms
+PUT /api/v1/patients/1793516679455 200 1 ms
+DELETE /api/v1/patients/1793516679455 200 1 ms
